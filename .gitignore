@@ -1,0 +1,23 @@
+# Terraform local files
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.backup
+terraform.tfstate.d/
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Sensitive local files
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
